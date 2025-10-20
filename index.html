@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr Trader Academy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== HEADER SECTION ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"> Dr Trader Academy</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Mentorship</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="btn-join">Join Now</a></li>
+      </ul>
+
+      <!-- Hamburger icon for mobile -->
+      <div class="menu-icon" id="menuIcon">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </nav>
+  </header>
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Master the Art of Smart Trading</h1>
+    <p>Join <span>Dr Trader Academy</span> and learn proven trading strategies from real market experts.</p>
+    <div class="hero-buttons">
+      <a href="#" class="btn-primary">Get Started</a>
+      <a href="#" class="btn-secondary">Watch Demo</a>
+    </div>
+  </div>
+</section>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuIcon = document.getElementById("menuIcon");
+    const navLinks = document.getElementById("navLinks");
+    menuIcon.onclick = () => navLinks.classList.toggle("active");
+  </script>
+  <!-- ===== ABOUT / MISSION SECTION ===== -->
+<section class="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>Our Mission</h2>
+      <p>
+        At <span>Dr Trader Academy</span>, our mission is to empower traders with
+        the knowledge, skills, and confidence needed to succeed in global markets.
+        We believe trading is not gambling — it’s a science that can be mastered
+        with discipline, education, and strategy.
+      </p>
+      <p>
+        Through our expertly designed courses and mentorship programs, we help
+        students understand the psychology of trading, risk management, and the
+        power of consistent learning.
+      </p>
+      <a href="#" class="btn-learn">Learn More</a>
+    </div>
+
+    <div class="about-image">
+      <img src="images/about.webp" alt="Trading Education">
+    </div>
+  </div>
+</section>
+<!-- ===== COURSES SECTION ===== -->
+<section class="courses">
+  <div class="courses-header">
+    <h2>Our Courses</h2>
+    <p>
+      Learn to trade confidently with our expertly designed courses — built for beginners and professionals who want to master the markets.
+    </p>
+  </div>
+
+  <div class="course-cards">
+    <!-- Forex Course -->
+    <div class="course-card">
+      <img src="images/forex.jpg" alt="Forex Trading">
+      <h3>Forex Mastery</h3>
+      <p>
+        Master currency trading with our step-by-step strategies, live examples, and mentorship designed to make you profitable in the Forex market.
+      </p>
+      <a href="#" class="btn-course">Join Now</a>
+    </div>
+
+    <!-- Crypto Course -->
+    <div class="course-card">
+      <img src="images/crypto.jpg" alt="Crypto Trading">
+      <h3>Crypto Pro</h3>
+      <p>
+        Learn how to trade Bitcoin, Ethereum, and altcoins safely and profitably — with insights into blockchain technology and crypto signals.
+      </p>
+      <a href="#" class="btn-course">Join Now</a>
+    </div>
+
+    <!-- Advanced Course -->
+    <div class="course-card">
+      <img src="images/advanced.jpg" alt="Advanced Trading">
+      <h3>Advanced Strategies</h3>
+      <p>
+        Deep dive into technical analysis, smart money concepts, and algorithmic trading tools used by professional traders worldwide.
+      </p>
+      <a href="#" class="btn-course">Join Now</a>
+    </div>
+  </div>
+</section>
+<!-- ===== TESTIMONIALS SECTION ===== -->
+<section class="testimonials">
+  <div class="testimonials-header">
+    <h2>What Our Students Say</h2>
+    <p>Hear from real traders who turned their passion into profit through our courses.</p>
+  </div>
+
+  <div class="testimonial-cards">
+    <!-- Testimonial 1 -->
+    <div class="testimonial-card">
+      <img src="images/student1.jpg" alt="Student 1">
+      <h3>Ali Khan</h3>
+      <p class="role">Forex Trader</p>
+      <p class="quote">
+        “Dr Trader Academy completely changed my trading mindset! The strategies are easy to follow, and the mentorship is world-class.”
+      </p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="testimonial-card">
+      <img src="images/student2.jpg" alt="Student 2">
+      <h3>Sara Malik</h3>
+      <p class="role">Crypto Analyst</p>
+      <p class="quote">
+        “Before joining, I was losing trades. Now, I trade confidently using risk management and chart patterns taught here.”
+      </p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div class="testimonial-card">
+      <img src="images/student3.jpg" alt="Student 3">
+      <h3>Usman Raza</h3>
+      <p class="role">Professional Trader</p>
+      <p class="quote">
+        “This academy is a game-changer! From psychology to advanced strategies, everything is explained clearly.”
+      </p>
+      <div class="stars">★★★★★</div>
+    </div>
+  </div>
+</section>
+<!-- ===== CONTACT / JOIN US SECTION ===== -->
+<section class="contact">
+  <div class="contact-container">
+    <!-- Contact Text -->
+    <div class="contact-info">
+      <h2>Join Dr Trader Academy</h2>
+      <p>
+        Ready to level up your trading career?  
+        Connect with us today — we’d love to guide you on your journey to financial freedom.
+      </p>
+
+      <div class="social-links">
+        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <textarea rows="5" placeholder="Your Message..." required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <p>© 2025 Dr Trader Academy. All Rights Reserved.</p>
+</footer>
+<!-- ===== FOOTER SECTION ===== -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand / Logo -->
+    <div class="footer-brand">
+      <h2>Dr Trader Academy</h2>
+      <p>
+        Learn. Trade. Succeed.  
+        Join the movement of smart, disciplined, and profitable traders.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Links -->
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Dr Trader Academy | All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
